@@ -1,6 +1,6 @@
 <!-- VIBRANT GREETING -->
 <h1 align="center">
-  👋✨ Hi, I am Jyotiprakash ! ✨👋
+   Hi, I am Jyotiprakash ! 
 </h1>
 <p align="center">
   <b>Venturing through the superposition of code and cosmos. Aim to make the paradox into reality.</b> 🎯<br>
